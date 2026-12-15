@@ -2,7 +2,7 @@
 
 
 >[!TIP]
->**This remote has been [integrated into the official smartir project](https://github.com/smartHomeHub/SmartIR/pull/1201) as of November 4, 2026**
+>**This remote has been [integrated into the official smartir project](https://github.com/smartHomeHub/SmartIR/pull/1201) as of November 4, 2026.**. There are couple of small improvements, including one that fixes an erratum I had listed.  It looks like they solved the issue of non-heat modes that only go down to 18C, by adding entries for 16C and 17C to all the other modes, and those temperatures simply send the code for 18C.  
 
 The main things in this repository are remote files for [SmartIR](https://github.com/smartHomeHub/SmartIR) that will let you control a Fujitsu ductless heat pump or air conditioner using a Broadlink IR transmitter.  The special feature of these files over other remotes is they send the "on" command with every temperature change so they "just work"--no need to leave the unit on or have a separate command to power on the unit.  Fujitsus have this peculiarity where the control string for every function is sent for any button press on the remote.  But for some odd reason, the "on" bit is only sent when the power button on the remote is turning the unit on.  There does not seem to be an ill effect from sending the "on" command" with every control string.  
 
